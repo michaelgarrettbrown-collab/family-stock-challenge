@@ -209,158 +209,150 @@
     }
   ],
   "valuations": {
-    "date": "2026-11-26",
+    "date": "2026-12-03",
     "prices": [
       {
         "instrumentId": "experian",
-        "price": 30,
+        "price": 31.36,
         "fxToGbp": 1,
-        "priceDate": "2026-11-25",
-        "fxDate": "2026-11-26",
-        "marketClosed": true,
-        "marketClosedReason": "Yahoo Finance has no Close for 2026-11-26; used the most recent available Close from 2026-11-25.",
+        "priceDate": "2026-12-03",
+        "fxDate": "2026-12-03",
+        "marketClosed": false,
         "priceSource": {
           "name": "Yahoo Finance",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/EXPN.L?period1=1795046400&period2=1795737600&interval=1d&events=history"
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/EXPN.L?period1=1795651200&period2=1796342400&interval=1d&events=history"
         },
         "fxSource": {
           "name": "ECB",
-          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-11-26&endPeriod=2026-11-26&format=csvdata"
+          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
         }
       },
       {
         "instrumentId": "astrazeneca",
-        "price": 139.26,
+        "price": 143.5,
         "fxToGbp": 1,
-        "priceDate": "2026-11-25",
-        "fxDate": "2026-11-26",
-        "marketClosed": true,
-        "marketClosedReason": "Yahoo Finance has no Close for 2026-11-26; used the most recent available Close from 2026-11-25.",
+        "priceDate": "2026-12-03",
+        "fxDate": "2026-12-03",
+        "marketClosed": false,
         "priceSource": {
           "name": "Yahoo Finance",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/AZN.L?period1=1795046400&period2=1795737600&interval=1d&events=history"
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/AZN.L?period1=1795651200&period2=1796342400&interval=1d&events=history"
         },
         "fxSource": {
           "name": "ECB",
-          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-11-26&endPeriod=2026-11-26&format=csvdata"
+          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
         }
       },
       {
         "instrumentId": "unilever",
-        "price": 50.67,
+        "price": 50.35,
         "fxToGbp": 1,
-        "priceDate": "2026-11-25",
-        "fxDate": "2026-11-26",
-        "marketClosed": true,
-        "marketClosedReason": "Yahoo Finance has no Close for 2026-11-26; used the most recent available Close from 2026-11-25.",
+        "priceDate": "2026-12-03",
+        "fxDate": "2026-12-03",
+        "marketClosed": false,
         "priceSource": {
           "name": "Yahoo Finance",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/ULVR.L?period1=1795046400&period2=1795737600&interval=1d&events=history"
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/ULVR.L?period1=1795651200&period2=1796342400&interval=1d&events=history"
         },
         "fxSource": {
           "name": "ECB",
-          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-11-26&endPeriod=2026-11-26&format=csvdata"
+          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
         }
       },
       {
         "instrumentId": "rheinmetall",
-        "price": 735.7999877929688,
-        "fxToGbp": 0.83755,
-        "priceDate": "2026-11-25",
-        "fxDate": "2026-11-26",
-        "marketClosed": true,
-        "marketClosedReason": "Yahoo Finance has no Close for 2026-11-26; used the most recent available Close from 2026-11-25.",
+        "price": 765.4000244140625,
+        "fxToGbp": 0.834,
+        "priceDate": "2026-12-03",
+        "fxDate": "2026-12-03",
+        "marketClosed": false,
         "priceSource": {
           "name": "Yahoo Finance",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/RHM.DE?period1=1795046400&period2=1795737600&interval=1d&events=history"
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/RHM.DE?period1=1795651200&period2=1796342400&interval=1d&events=history"
         },
         "fxSource": {
           "name": "ECB",
-          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-11-26&endPeriod=2026-11-26&format=csvdata"
+          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
         }
       },
       {
         "instrumentId": "servicenow",
-        "price": 92.16000366210938,
-        "fxToGbp": 0.7631435079726652,
-        "priceDate": "2026-11-25",
-        "fxDate": "2026-11-26",
-        "marketClosed": true,
-        "marketClosedReason": "Yahoo Finance has no Close for 2026-11-26; used the most recent available Close from 2026-11-25.",
+        "price": 87.75,
+        "fxToGbp": 0.770296481019673,
+        "priceDate": "2026-12-03",
+        "fxDate": "2026-12-03",
+        "marketClosed": false,
         "priceSource": {
           "name": "Yahoo Finance",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/NOW?period1=1795046400&period2=1795737600&interval=1d&events=history"
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/NOW?period1=1795651200&period2=1796342400&interval=1d&events=history"
         },
         "fxSource": {
           "name": "ECB",
-          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-11-26&endPeriod=2026-11-26&format=csvdata"
+          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
         }
       },
       {
         "instrumentId": "andrada",
-        "price": 0.04400000095367432,
+        "price": 0.04550000190734863,
         "fxToGbp": 1,
-        "priceDate": "2026-11-25",
-        "fxDate": "2026-11-26",
-        "marketClosed": true,
-        "marketClosedReason": "Yahoo Finance has no Close for 2026-11-26; used the most recent available Close from 2026-11-25.",
+        "priceDate": "2026-12-03",
+        "fxDate": "2026-12-03",
+        "marketClosed": false,
         "priceSource": {
           "name": "Yahoo Finance",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/ATM.L?period1=1795046400&period2=1795737600&interval=1d&events=history"
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/ATM.L?period1=1795651200&period2=1796342400&interval=1d&events=history"
         },
         "fxSource": {
           "name": "ECB",
-          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-11-26&endPeriod=2026-11-26&format=csvdata"
+          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
         }
       },
       {
         "instrumentId": "charter",
-        "price": 147.27000427246094,
-        "fxToGbp": 0.7631435079726652,
-        "priceDate": "2026-11-25",
-        "fxDate": "2026-11-26",
-        "marketClosed": true,
-        "marketClosedReason": "Yahoo Finance has no Close for 2026-11-26; used the most recent available Close from 2026-11-25.",
+        "price": 150.97000122070312,
+        "fxToGbp": 0.770296481019673,
+        "priceDate": "2026-12-03",
+        "fxDate": "2026-12-03",
+        "marketClosed": false,
         "priceSource": {
           "name": "Yahoo Finance",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/CHTR?period1=1795046400&period2=1795737600&interval=1d&events=history"
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/CHTR?period1=1795651200&period2=1796342400&interval=1d&events=history"
         },
         "fxSource": {
           "name": "ECB",
-          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-11-26&endPeriod=2026-11-26&format=csvdata"
+          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
         }
       },
       {
         "instrumentId": "sk-hynix",
-        "price": 1053000,
-        "fxToGbp": 0.0005675419278333052,
-        "priceDate": "2026-11-26",
-        "fxDate": "2026-11-26",
+        "price": 1337000,
+        "fxToGbp": 0.0005828947644308389,
+        "priceDate": "2026-12-03",
+        "fxDate": "2026-12-03",
         "marketClosed": false,
         "priceSource": {
           "name": "Yahoo Finance",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?period1=1795046400&period2=1795737600&interval=1d&events=history"
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?period1=1795651200&period2=1796342400&interval=1d&events=history"
         },
         "fxSource": {
           "name": "ECB",
-          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-11-26&endPeriod=2026-11-26&format=csvdata"
+          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
         }
       },
       {
         "instrumentId": "chevron",
-        "price": 210.9499969482422,
-        "fxToGbp": 0.7631435079726652,
-        "priceDate": "2026-11-25",
-        "fxDate": "2026-11-26",
-        "marketClosed": true,
-        "marketClosedReason": "Yahoo Finance has no Close for 2026-11-26; used the most recent available Close from 2026-11-25.",
+        "price": 212.3300018310547,
+        "fxToGbp": 0.770296481019673,
+        "priceDate": "2026-12-03",
+        "fxDate": "2026-12-03",
+        "marketClosed": false,
         "priceSource": {
           "name": "Yahoo Finance",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/CVX?period1=1795046400&period2=1795737600&interval=1d&events=history"
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/CVX?period1=1795651200&period2=1796342400&interval=1d&events=history"
         },
         "fxSource": {
           "name": "ECB",
-          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-11-26&endPeriod=2026-11-26&format=csvdata"
+          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
         }
       }
     ],
@@ -1698,6 +1690,171 @@
           "michael:XLON:EXPN": 36258.16533720087,
           "michael:XNYS:NOW": 27569.32037771299,
           "michael:XNAS:CHTR": 25009.25310971345
+        }
+      },
+      {
+        "date": "2026-12-03",
+        "prices": [
+          {
+            "instrumentId": "experian",
+            "price": 31.36,
+            "fxToGbp": 1,
+            "priceDate": "2026-12-03",
+            "fxDate": "2026-12-03",
+            "marketClosed": false,
+            "priceSource": {
+              "name": "Yahoo Finance",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/EXPN.L?period1=1795651200&period2=1796342400&interval=1d&events=history"
+            },
+            "fxSource": {
+              "name": "ECB",
+              "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
+            }
+          },
+          {
+            "instrumentId": "astrazeneca",
+            "price": 143.5,
+            "fxToGbp": 1,
+            "priceDate": "2026-12-03",
+            "fxDate": "2026-12-03",
+            "marketClosed": false,
+            "priceSource": {
+              "name": "Yahoo Finance",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/AZN.L?period1=1795651200&period2=1796342400&interval=1d&events=history"
+            },
+            "fxSource": {
+              "name": "ECB",
+              "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
+            }
+          },
+          {
+            "instrumentId": "unilever",
+            "price": 50.35,
+            "fxToGbp": 1,
+            "priceDate": "2026-12-03",
+            "fxDate": "2026-12-03",
+            "marketClosed": false,
+            "priceSource": {
+              "name": "Yahoo Finance",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/ULVR.L?period1=1795651200&period2=1796342400&interval=1d&events=history"
+            },
+            "fxSource": {
+              "name": "ECB",
+              "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
+            }
+          },
+          {
+            "instrumentId": "rheinmetall",
+            "price": 765.4000244140625,
+            "fxToGbp": 0.834,
+            "priceDate": "2026-12-03",
+            "fxDate": "2026-12-03",
+            "marketClosed": false,
+            "priceSource": {
+              "name": "Yahoo Finance",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/RHM.DE?period1=1795651200&period2=1796342400&interval=1d&events=history"
+            },
+            "fxSource": {
+              "name": "ECB",
+              "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
+            }
+          },
+          {
+            "instrumentId": "servicenow",
+            "price": 87.75,
+            "fxToGbp": 0.770296481019673,
+            "priceDate": "2026-12-03",
+            "fxDate": "2026-12-03",
+            "marketClosed": false,
+            "priceSource": {
+              "name": "Yahoo Finance",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/NOW?period1=1795651200&period2=1796342400&interval=1d&events=history"
+            },
+            "fxSource": {
+              "name": "ECB",
+              "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
+            }
+          },
+          {
+            "instrumentId": "andrada",
+            "price": 0.04550000190734863,
+            "fxToGbp": 1,
+            "priceDate": "2026-12-03",
+            "fxDate": "2026-12-03",
+            "marketClosed": false,
+            "priceSource": {
+              "name": "Yahoo Finance",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/ATM.L?period1=1795651200&period2=1796342400&interval=1d&events=history"
+            },
+            "fxSource": {
+              "name": "ECB",
+              "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
+            }
+          },
+          {
+            "instrumentId": "charter",
+            "price": 150.97000122070312,
+            "fxToGbp": 0.770296481019673,
+            "priceDate": "2026-12-03",
+            "fxDate": "2026-12-03",
+            "marketClosed": false,
+            "priceSource": {
+              "name": "Yahoo Finance",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/CHTR?period1=1795651200&period2=1796342400&interval=1d&events=history"
+            },
+            "fxSource": {
+              "name": "ECB",
+              "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
+            }
+          },
+          {
+            "instrumentId": "sk-hynix",
+            "price": 1337000,
+            "fxToGbp": 0.0005828947644308389,
+            "priceDate": "2026-12-03",
+            "fxDate": "2026-12-03",
+            "marketClosed": false,
+            "priceSource": {
+              "name": "Yahoo Finance",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?period1=1795651200&period2=1796342400&interval=1d&events=history"
+            },
+            "fxSource": {
+              "name": "ECB",
+              "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
+            }
+          },
+          {
+            "instrumentId": "chevron",
+            "price": 212.3300018310547,
+            "fxToGbp": 0.770296481019673,
+            "priceDate": "2026-12-03",
+            "fxDate": "2026-12-03",
+            "marketClosed": false,
+            "priceSource": {
+              "name": "Yahoo Finance",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/CVX?period1=1795651200&period2=1796342400&interval=1d&events=history"
+            },
+            "fxSource": {
+              "name": "ECB",
+              "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+GBP.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
+            }
+          }
+        ],
+        "playerValues": {
+          "lee": 113023.38820389064,
+          "roger": 105253.60218237372,
+          "michael": 90275.8812832913
+        },
+        "holdingValues": {
+          "lee:XETR:RHM": 13843.281209485953,
+          "lee:XKRX:000660": 56772.68059960345,
+          "lee:XNYS:CVX": 42407.426394801245,
+          "roger:XLON:AZN": 35171.56511029412,
+          "roger:XLON:ULVR": 33970.91722497723,
+          "roger:XLON:ATM": 36111.11984710238,
+          "michael:XLON:EXPN": 37901.86883248731,
+          "michael:XNYS:NOW": 26496.12731311601,
+          "michael:XNAS:CHTR": 25877.885137687972
         }
       }
     ]
