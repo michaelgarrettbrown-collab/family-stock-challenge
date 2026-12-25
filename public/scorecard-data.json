@@ -30,51 +30,51 @@
       "id": "roger",
       "name": "Roger",
       "publicThesis": "AstraZeneca and Unilever as established core holdings, plus a deliberately speculative Andrada Mining position.",
-      "value": 111804.54837722264,
+      "value": 128115.34694190568,
       "cash": 0,
-      "return": 11.804548377222645,
+      "return": 28.11534694190567,
       "startValue": 100000,
       "holdings": [
         {
           "instrumentId": "astrazeneca",
           "checkpointValue": 30098.036205882356,
-          "checkpointReturn": 12.85016286644951,
+          "checkpointReturn": 13.322475570032587,
           "name": "AstraZeneca",
           "fullName": "AstraZeneca",
           "ticker": "XLON:AZN",
           "currency": "GBP",
           "quantity": 245.09801470588238,
-          "value": 33965.68287794118,
+          "value": 34107.83972647059,
           "costBasis": 33333.33,
-          "return": 1.8970588235294183,
+          "return": 2.3235294117647243,
           "startValue": 33333.33
         },
         {
           "instrumentId": "unilever",
           "checkpointValue": 31059.6062453193,
-          "checkpointReturn": 11.350059737156503,
+          "checkpointReturn": 11.024220701640065,
           "name": "Unilever",
           "fullName": "Unilever",
           "ticker": "XLON:ULVR",
           "currency": "GBP",
           "quantity": 674.69547616638,
-          "value": 34584.89010828864,
+          "value": 34483.68578686368,
           "costBasis": 33333.33,
-          "return": 3.754680700333979,
+          "return": 3.451067705697808,
           "startValue": 33333.33
         },
         {
           "instrumentId": "andrada",
           "checkpointValue": 51587.3119047619,
-          "checkpointReturn": -16.15384908822868,
+          "checkpointReturn": 15.384615384615374,
           "name": "Andrada",
           "fullName": "Andrada Mining",
           "ticker": "XLON:ATM",
           "currency": "GBP",
           "quantity": 793650.9523809522,
-          "value": 43253.97539099283,
+          "value": 59523.82142857141,
           "costBasis": 33333.34,
-          "return": 29.76190022059846,
+          "return": 78.57142857142854,
           "startValue": 33333.34
         }
       ],
@@ -176,23 +176,23 @@
       "id": "michael",
       "name": "Michael",
       "publicThesis": "AI reassessment, not a crash: cash flow, proprietary data and workflows may reward SaaS and effective AI users.",
-      "value": 96208.52116772793,
+      "value": 95870.11162458072,
       "cash": 0,
-      "return": -3.791478832272066,
+      "return": -4.129888375419277,
       "startValue": 100000,
       "holdings": [
         {
           "instrumentId": "experian",
           "checkpointValue": 29792.125852066714,
-          "checkpointReturn": 32.4137931034483,
+          "checkpointReturn": 31.277890466531467,
           "name": "Experian",
           "fullName": "Experian",
           "ticker": "XLON:EXPN",
           "currency": "GBP",
           "quantity": 1208.605511240029,
-          "value": 39448.88388687455,
+          "value": 39110.47434372734,
           "costBasis": 33333.34,
-          "return": 18.34662799129807,
+          "return": 17.331399564902128,
           "startValue": 33333.34
         },
         {
@@ -597,8 +597,8 @@
       "playerId": "roger",
       "player": "Roger",
       "previousValue": 112744.95435596355,
-      "currentValue": 111804.54837722264,
-      "change": -940.405978740906
+      "currentValue": 128115.34694190568,
+      "change": 15370.392585942129
     },
     {
       "playerId": "lee",
@@ -611,8 +611,8 @@
       "playerId": "michael",
       "player": "Michael",
       "previousValue": 87903.17803275472,
-      "currentValue": 96208.52116772793,
-      "change": 8305.343134973213
+      "currentValue": 95870.11162458072,
+      "change": 7966.933591826004
     }
   ],
   "warnings": []
