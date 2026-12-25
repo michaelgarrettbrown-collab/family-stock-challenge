@@ -3,7 +3,7 @@
   "calculationVersion": "1.0.0",
   "title": "Family Stock Challenge",
   "year": 2026,
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-24",
   "reportingCurrency": "GBP",
   "rules": [
     "£100,000 starting capital each",
@@ -27,127 +27,54 @@
   },
   "players": [
     {
-      "id": "lee",
-      "name": "Lee",
-      "publicThesis": "SK Hynix strength; European rearmament for Rheinmetall, even with peace; Venezuela upside for Chevron.",
-      "value": 106225.02961584595,
-      "cash": 0,
-      "return": 6.225029615845945,
-      "startValue": 100000,
-      "holdings": [
-        {
-          "instrumentId": "rheinmetall",
-          "checkpointValue": 17725.652502618235,
-          "checkpointReturn": -18.877439567409738,
-          "name": "Rheinmetall",
-          "fullName": "Rheinmetall",
-          "ticker": "XETR:RHM",
-          "currency": "EUR",
-          "quantity": 21.68625293325576,
-          "value": 14379.503163507427,
-          "costBasis": 33333.33,
-          "return": -56.86148619562634,
-          "startValue": 33333.33
-        },
-        {
-          "instrumentId": "sk-hynix",
-          "checkpointValue": 71842.82195401029,
-          "checkpointReturn": -27.741023440751135,
-          "name": "SK Hynix",
-          "fullName": "SK Hynix",
-          "ticker": "XKRX:000660",
-          "currency": "KRW",
-          "quantity": 72.84803451937624,
-          "value": 51912.887875251196,
-          "costBasis": 33333.33,
-          "return": 55.7386791996215,
-          "startValue": 33333.33
-        },
-        {
-          "instrumentId": "chevron",
-          "checkpointValue": 39851.1312707573,
-          "checkpointReturn": 0.2045294668707065,
-          "name": "Chevron",
-          "fullName": "Chevron",
-          "ticker": "XNYS:CVX",
-          "currency": "USD",
-          "quantity": 259.28216214784,
-          "value": 39932.63857708733,
-          "costBasis": 33333.34,
-          "return": 19.797891771683652,
-          "startValue": 33333.34
-        }
-      ],
-      "checkpoints": [
-        {
-          "label": "Start",
-          "value": 100000
-        },
-        {
-          "label": "Q1",
-          "value": 97392.3
-        },
-        {
-          "label": "Q2",
-          "value": 144924.57
-        },
-        {
-          "label": "Q3",
-          "value": 129419.60572738582
-        }
-      ],
-      "rank": 1,
-      "color": "green"
-    },
-    {
       "id": "roger",
       "name": "Roger",
       "publicThesis": "AstraZeneca and Unilever as established core holdings, plus a deliberately speculative Andrada Mining position.",
-      "value": 102992.63337947801,
+      "value": 111804.54837722264,
       "cash": 0,
-      "return": 2.9926333794780158,
+      "return": 11.804548377222645,
       "startValue": 100000,
       "holdings": [
         {
           "instrumentId": "astrazeneca",
           "checkpointValue": 30098.036205882356,
-          "checkpointReturn": 11.286644951140046,
+          "checkpointReturn": 12.85016286644951,
           "name": "AstraZeneca",
           "fullName": "AstraZeneca",
           "ticker": "XLON:AZN",
           "currency": "GBP",
           "quantity": 245.09801470588238,
-          "value": 33495.09468970588,
+          "value": 33965.68287794118,
           "costBasis": 33333.33,
-          "return": 0.48529411764706154,
+          "return": 1.8970588235294183,
           "startValue": 33333.33
         },
         {
           "instrumentId": "unilever",
           "checkpointValue": 31059.6062453193,
-          "checkpointReturn": 10.046703595090701,
+          "checkpointReturn": 11.350059737156503,
           "name": "Unilever",
           "fullName": "Unilever",
           "ticker": "XLON:ULVR",
           "currency": "GBP",
           "quantity": 674.69547616638,
-          "value": 34180.07282258881,
+          "value": 34584.89010828864,
           "costBasis": 33333.33,
-          "return": 2.540228721789295,
+          "return": 3.754680700333979,
           "startValue": 33333.33
         },
         {
           "instrumentId": "andrada",
           "checkpointValue": 51587.3119047619,
-          "checkpointReturn": -31.538464472844062,
+          "checkpointReturn": -16.15384908822868,
           "name": "Andrada",
           "fullName": "Andrada Mining",
           "ticker": "XLON:ATM",
           "currency": "GBP",
           "quantity": 793650.9523809522,
-          "value": 35317.46586718331,
+          "value": 43253.97539099283,
           "costBasis": 33333.34,
-          "return": 5.952376411074667,
+          "return": 29.76190022059846,
           "startValue": 33333.34
         }
       ],
@@ -169,6 +96,79 @@
           "value": 112744.95435596355
         }
       ],
+      "rank": 1,
+      "color": "green"
+    },
+    {
+      "id": "lee",
+      "name": "Lee",
+      "publicThesis": "SK Hynix strength; European rearmament for Rheinmetall, even with peace; Venezuela upside for Chevron.",
+      "value": 107859.08761623994,
+      "cash": 0,
+      "return": 7.859087616239946,
+      "startValue": 100000,
+      "holdings": [
+        {
+          "instrumentId": "rheinmetall",
+          "checkpointValue": 17725.652502618235,
+          "checkpointReturn": -15.572014720458082,
+          "name": "Rheinmetall",
+          "fullName": "Rheinmetall",
+          "ticker": "XETR:RHM",
+          "currency": "EUR",
+          "quantity": 21.68625293325576,
+          "value": 14965.411285613278,
+          "costBasis": 33333.33,
+          "return": -55.10376165353633,
+          "startValue": 33333.33
+        },
+        {
+          "instrumentId": "sk-hynix",
+          "checkpointValue": 71842.82195401029,
+          "checkpointReturn": -29.948669334766397,
+          "name": "SK Hynix",
+          "fullName": "SK Hynix",
+          "ticker": "XKRX:000660",
+          "currency": "KRW",
+          "quantity": 72.84803451937624,
+          "value": 50326.852766238786,
+          "costBasis": 33333.33,
+          "return": 50.980573396773686,
+          "startValue": 33333.33
+        },
+        {
+          "instrumentId": "chevron",
+          "checkpointValue": 39851.1312707573,
+          "checkpointReturn": 6.81459272806979,
+          "name": "Chevron",
+          "fullName": "Chevron",
+          "ticker": "XNYS:CVX",
+          "currency": "USD",
+          "quantity": 259.28216214784,
+          "value": 42566.82356438787,
+          "costBasis": 33333.34,
+          "return": 27.700445153074593,
+          "startValue": 33333.34
+        }
+      ],
+      "checkpoints": [
+        {
+          "label": "Start",
+          "value": 100000
+        },
+        {
+          "label": "Q1",
+          "value": 97392.3
+        },
+        {
+          "label": "Q2",
+          "value": 144924.57
+        },
+        {
+          "label": "Q3",
+          "value": 129419.60572738582
+        }
+      ],
       "rank": 2,
       "color": "blue"
     },
@@ -176,51 +176,51 @@
       "id": "michael",
       "name": "Michael",
       "publicThesis": "AI reassessment, not a crash: cash flow, proprietary data and workflows may reward SaaS and effective AI users.",
-      "value": 92093.5721191429,
+      "value": 96208.52116772793,
       "cash": 0,
-      "return": -7.906427880857092,
+      "return": -3.791478832272066,
       "startValue": 100000,
       "holdings": [
         {
           "instrumentId": "experian",
           "checkpointValue": 29792.125852066714,
-          "checkpointReturn": 26.369168356997985,
+          "checkpointReturn": 32.4137931034483,
           "name": "Experian",
           "fullName": "Experian",
           "ticker": "XLON:EXPN",
           "currency": "GBP",
           "quantity": 1208.605511240029,
-          "value": 37648.061675126904,
+          "value": 39448.88388687455,
           "costBasis": 33333.34,
-          "return": 12.944162436548234,
+          "return": 18.34662799129807,
           "startValue": 33333.34
         },
         {
           "instrumentId": "servicenow",
           "checkpointValue": 39537.167032288366,
-          "checkpointReturn": -38.577067550035196,
+          "checkpointReturn": -37.71133283258955,
           "name": "ServiceNow",
           "fullName": "ServiceNow",
           "ticker": "XNYS:NOW",
           "currency": "USD",
           "quantity": 391.99214361038634,
-          "value": 24284.887398872237,
+          "value": 24627.174380165234,
           "costBasis": 33333.33,
-          "return": -27.145330517916342,
+          "return": -26.118469471351247,
           "startValue": 33333.33
         },
         {
           "instrumentId": "charter",
           "checkpointValue": 18573.885148399633,
-          "checkpointReturn": 62.381875435158804,
+          "checkpointReturn": 72.99807037655096,
           "name": "Charter",
           "fullName": "Charter Communications",
           "ticker": "XNAS:CHTR",
           "currency": "USD",
           "quantity": 222.5257166885858,
-          "value": 30160.623045143755,
+          "value": 32132.462900688144,
           "costBasis": 33333.33,
-          "return": -9.51812181638092,
+          "return": -3.6026016581957365,
           "startValue": 33333.33
         }
       ],
@@ -265,7 +265,7 @@
     },
     {
       "label": "Now",
-      "date": "2026-12-17"
+      "date": "2026-12-24"
     }
   ],
   "checkpointLeaders": [
@@ -286,22 +286,22 @@
     },
     {
       "label": "Now",
-      "name": "Lee",
-      "date": "17 Dec"
+      "name": "Roger",
+      "date": "24 Dec"
     }
   ],
   "biggestWinner": {
     "instrumentId": "charter",
     "checkpointValue": 18573.885148399633,
-    "checkpointReturn": 62.381875435158804,
+    "checkpointReturn": 72.99807037655096,
     "name": "Charter",
     "fullName": "Charter Communications",
     "ticker": "XNAS:CHTR",
     "currency": "USD",
     "quantity": 222.5257166885858,
-    "value": 30160.623045143755,
+    "value": 32132.462900688144,
     "costBasis": 33333.33,
-    "return": 62.381875435158804,
+    "return": 72.99807037655096,
     "startValue": 18573.885148399633,
     "player": "Michael",
     "since": "2026-09-30",
@@ -594,25 +594,25 @@
   ],
   "changesSincePreviousCheckpoint": [
     {
-      "playerId": "lee",
-      "player": "Lee",
-      "previousValue": 129419.60572738582,
-      "currentValue": 106225.02961584595,
-      "change": -23194.576111539864
-    },
-    {
       "playerId": "roger",
       "player": "Roger",
       "previousValue": 112744.95435596355,
-      "currentValue": 102992.63337947801,
-      "change": -9752.320976485542
+      "currentValue": 111804.54837722264,
+      "change": -940.405978740906
+    },
+    {
+      "playerId": "lee",
+      "player": "Lee",
+      "previousValue": 129419.60572738582,
+      "currentValue": 107859.08761623994,
+      "change": -21560.51811114588
     },
     {
       "playerId": "michael",
       "player": "Michael",
       "previousValue": 87903.17803275472,
-      "currentValue": 92093.5721191429,
-      "change": 4190.394086388187
+      "currentValue": 96208.52116772793,
+      "change": 8305.343134973213
     }
   ],
   "warnings": []
